@@ -1,4 +1,8 @@
+import React from "react";
+import MainLayout from "./layout/MainLayout";
+
 const App = () => {
-  return <div className="font-bold text-3xl">Hello, Codeverse!</div>;
-}
+  return <MainLayout />;
+};
+
 export default App;

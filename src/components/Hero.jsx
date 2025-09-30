@@ -27,7 +27,7 @@ const Hero = () => {
         {/* Right Image with Circle Background */}
         <div className="md:w-1/2 flex justify-center mb-8 md:mb-0 relative">
           {/* Light circle behind image */}
-          <div className="absolute top-1/3 left-1/3 transform -translate-x-1/2 -translate-y-1/2 w-56 h-56 bg-yellow-100 rounded-full z-0 opacity-50"></div>
+          <div className="absolute top-1/3 left-[38%] transform -translate-x-1/2 -translate-y-1/2 w-56 h-56 bg-[#457e7e] rounded-full z-0 opacity-50"></div>
           
           <img
             src={heroImage}
