@@ -22,7 +22,7 @@ const teamMembers = [
 const Team = () => {
   return (
     <section className="py-12 px-6 md:px-16 bg-white">
-      <div className="max-w-6xl mx-auto text-center">
+      <div className="max-w-7xl mx-auto text-center">
         <p className="text-sm text-gray-500 tracking-wide uppercase mb-2">
           Meet the minds behind the magic
         </p>

@@ -49,7 +49,7 @@ const FAQ = () => {
 
   return (
     <section className="py-12 px-6 md:px-16 bg-white">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold mb-4">FAQ</h2>
           <p className="text-gray-600">Some questions people usually ask</p>

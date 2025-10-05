@@ -25,8 +25,8 @@ const Navbar = () => {
 
   const links = [
     { href: "#home", label: "HOME" },
-    { href: "#about", label: "PROJECTS" },
-    { href: "#solution", label: "ABOUT US" },
+    { href: "#projects", label: "PROJECTS" },
+    { href: "#about", label: "ABOUT US" },
     { href: "#services", label: "SERVICES" },
     { href: "#testimonial", label: "TESTIMONIAL" },
     { href: "#faq", label: "FAQ" },

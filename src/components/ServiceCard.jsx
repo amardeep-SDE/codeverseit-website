@@ -8,7 +8,7 @@ const ServiceCard = ({ title, description, image, icon, delay = 0 }) => {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay }}
-      className="group relative rounded-2xl overflow-hidden shadow-lg bg-white border border-gray-200 hover:shadow-2xl transition duration-500 w-[350px] mx-auto"
+      className="group relative rounded-2xl overflow-hidden shadow-lg bg-white border border-gray-200 hover:shadow-2xl transition duration-500 w-full max-w-xs mx-auto"
     >
       <div className="relative h-60 p-2 overflow-hidden rounded-t-2xl">
         <img
@@ -16,7 +16,7 @@ const ServiceCard = ({ title, description, image, icon, delay = 0 }) => {
           alt={title}
           className="w-full h-full object-cover transform group-hover:scale-105 transition duration-500 rounded-lg"
         />
-        <div className="absolute -bottom-5 left-1/2 transform -translate-x-1/2 bg-white p-3 rounded-full border border-indigo-300 shadow-md z-10">
+        <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-white p-3 rounded-full border border-indigo-300 shadow-md z-10">
           <span className="text-indigo-600">{icon}</span>
         </div>
       </div>

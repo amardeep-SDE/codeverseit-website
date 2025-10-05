@@ -4,7 +4,7 @@ import img2 from "../assets/img2.jpg";
 import img3 from "../assets/img3.jpg";
 const AboutUs = () => {
   return (
-    <section className="w-full bg-white py-16 px-6 md:px-20">
+    <section className="w-7xl mx-auto bg-white py-16 px-6 md:px-20">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
         <div className="space-y-6">
           <p className="text-sm tracking-wider font-semibold text-gray-500">

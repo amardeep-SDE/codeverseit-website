@@ -11,9 +11,14 @@ import img from "../assets/footer.png";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#0b3b3b] text-gray-200 py-10 px-6 md:px-16">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+   <footer className="bg-[#0b3b3b] text-gray-200 py-10 px-6 sm:px-10 md:px-16">
+      {/* Top Grid Section */}
+      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 text-center sm:text-left">
+        {/* Services */}
         <div>
+          <h3 className="font-semibold text-white mb-4 uppercase tracking-wide">
+            Services
+          </h3>
           <h3 className="font-semibold text-white mb-4">services</h3>
           <ul className="space-y-2 text-sm">
             <li>Home</li>
